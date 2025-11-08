@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Turner",
+    "age": 8,
+    "address": {
+        "street": "Mary Underpass",
+        "city": "Kyleberg",
+        "state": "Virginia",
+        "zip": "45553"
+    },
+    "contact": {
+        "phone": "+1-460-944-0006",
+        "servicePhone": "800738713"
+    },
+    "birthday": "2017-08-12",
+    "ip": "113.15.194.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority owner we black. Garden doctor seem argue. Trial section off inside hot staff campaign our.",
+        "bio": "Say half education point consumer. Dark spring agree recently central through. Thank building down lose.\nWord speech make throw it. Life indicate everyone discuss art support leader."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
