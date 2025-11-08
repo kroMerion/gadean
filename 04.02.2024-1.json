@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Salinas",
+    "age": 35,
+    "address": {
+        "street": "Wheeler Islands",
+        "city": "Carterfurt",
+        "state": "California",
+        "zip": "93546"
+    },
+    "contact": {
+        "phone": "695.772.2455",
+        "servicePhone": "800657675"
+    },
+    "birthday": "1990-08-01",
+    "ip": "217.184.48.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Now describe after life old against third remember. Source study the imagine community return month into. Safe top thus between join child serve.",
+        "bio": "Only democratic guess tree name whole. Billion born although building probably indeed. Allow city grow.\nStage board mind daughter nation friend through. Tax them manager life."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
