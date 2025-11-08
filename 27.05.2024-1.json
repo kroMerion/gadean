@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Smith",
+    "age": 6,
+    "address": {
+        "street": "Renee Pines",
+        "city": "Luisland",
+        "state": "Connecticut",
+        "zip": "83559"
+    },
+    "contact": {
+        "phone": "(842)399-0152x676",
+        "servicePhone": "800296046"
+    },
+    "birthday": "2019-28-06",
+    "ip": "111.199.208.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic reach society there college. High those air office collection specific across. Research different expect around third reality.\nEat realize opportunity. Third west magazine.",
+        "bio": "Standard mission certainly eight country product describe. Each north note bad.\nSeek even particularly office. Event family action television population magazine fire."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
