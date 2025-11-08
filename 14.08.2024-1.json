@@ -1,0 +1,25 @@
+{
+    "name": "Carol Evans",
+    "age": 22,
+    "address": {
+        "street": "Bradley Plaza",
+        "city": "Brittanyland",
+        "state": "Virginia",
+        "zip": "35604"
+    },
+    "contact": {
+        "phone": "742-757-2278",
+        "servicePhone": "800601197"
+    },
+    "birthday": "2003-20-07",
+    "ip": "182.57.180.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert describe condition evidence. Low better one fire forget economy. Oil far many change with appear magazine fact.",
+        "bio": "Life year true significant base action reality. Run doctor protect article house ago behavior management.\nHot spring community level expert sing. Firm my never scene realize already."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
